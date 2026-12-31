@@ -6,15 +6,16 @@ before planning or changing the project. Treat the status page as a dated
 handoff: verify mutable facts such as the current branch, worktree, npm version,
 and remote state before acting.
 
-## GBrain remote-only policy
+## Optional maintainer knowledge
 
-GBrain is hosted remotely on the Mac Mini and exposed through the configured
-`gbrain` MCP server. Use MCP tools for brain search/query/get/write operations.
-Do not create, initialize, sync, or query a MacBook-local GBrain store. If the
-MCP server is unavailable, report that GBrain is unavailable instead of
-falling back locally. On the Mac Mini, the local `gbrain` CLI is reserved for
-host maintenance; normal agent work should still prefer MCP. Never commit a
-private GBrain address, credential, or personal infrastructure detail here.
+Sinter requires no private knowledge service. For maintainer requests about saved
+knowledge, use only the installed `recall` router for read-only lookups and
+`remember` for explicitly authorized saves. If a router or remote service is
+unavailable, report it and stop that operation. Never create, sync or query a
+local GBrain store. Reserve the GBrain CLI for authorized host maintenance.
+
+Keep private notes, credentials, service addresses and personal infrastructure
+details out of this public repository.
 
 ## Continuation protocol
 
